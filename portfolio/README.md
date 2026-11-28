@@ -10,6 +10,7 @@ Each product appears once. Modules, related repositories and adaptations are doc
 | --- | --- |
 | [Riverz AI](https://github.com/excelenciaempire/riverz-showcase) | Product/market research, creative generation, video editing, Landing Lab/CRO, integrations and the Windows preview; [UI review workspace](riverz-systems.md#riverz-ai-ui-workspace) |
 | [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase) | Merchant-specific assistance and commerce workflows; [Dealers and Ventas adaptations](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/VARIANTS.md), all extending wacrm |
+| [Ruvi](https://github.com/excelenciaempire/ruvi-showcase) | Profit per order, cash and reserves, cash-on-delivery economics, checkout and subscriptions; it grew out of the earlier [Saldexo/Shopify accounting app](web-and-commerce.md#ruvi-formerly-riverz-balance-and-saldexo) |
 | [Raptor](https://github.com/excelenciaempire/radar-showcase) | Catalog collection, product/supplier research, stock history, COD economics and read-only assistant access in [one system](https://github.com/excelenciaempire/radar-showcase/blob/main/SYSTEM.md) |
 | [Rivo](https://github.com/excelenciaempire/rivo-releases) | Windows voice assistance, dictation, screen context and desktop interaction |
 
@@ -17,7 +18,7 @@ Each product appears once. Modules, related repositories and adaptations are doc
 
 | Work | Scope |
 | --- | --- |
-| [Accounting and commerce](web-and-commerce.md) | Riverz Balance/Saldexo; Nicolas Vehiculos; Blackyak storefront customization; the Riverz company website |
+| [Web and commerce](web-and-commerce.md) | Nicolas Vehiculos; Blackyak storefront customization; the Riverz company website |
 | [Desktop automation](automation.md) | Brops Windows adaptation; Riverz Harness; Screenplay; LeadSwarm prototype; the credited Odylic Windows adaptation |
 | [AI workflows and knowledge](ai-workflows.md) | Content Studio; Cerebro MEGA; business research/presentations; reusable workflow tools; Neo security-tool integrations |
 | [Visualization](web-and-commerce.md#visualizador) | Visualizador: a bilingual architecture and workflow canvas |

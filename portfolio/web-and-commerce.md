@@ -2,11 +2,11 @@
 
 These projects cover business applications, a client website, storefront customization and interface work. The summaries expose no operational accounts or business records.
 
-## Riverz Balance and Saldexo
+## Ruvi (formerly riverz Balance) and Saldexo
 
-[Functional screenshot tour](visual-tours.md#riverz-balance).
+[Ruvi case study](https://github.com/excelenciaempire/ruvi-showcase) · [Earlier screenshot tour](visual-tours.md#riverz-balance).
 
-**Work:** The earlier Saldexo/Shopify accounting application synchronizes orders, computes business figures, tracks transfers/expenses and optionally updates a spreadsheet. The same development repository also contains its newer **Riverz Balance** application.
+**Work:** The earlier Saldexo/Shopify accounting application synchronizes orders, computes business figures, tracks transfers/expenses and optionally updates a spreadsheet. The same development repository contains its successor, **Ruvi**, presented in its own case study.
 
 **My contribution:** Evolving the financial model into a multi-business workspace with country/currency-specific settings, profitability and cash views, receipts, ledger entries and business-scoped integrations. This includes separate synchronization and reconciliation workflows, rather than treating every connector as one identical source.
 
