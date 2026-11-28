@@ -9,7 +9,7 @@ Each product appears once. Modules, related repositories and adaptations are doc
 | Product | Included work |
 | --- | --- |
 | [Riverz AI](https://github.com/excelenciaempire/riverz-showcase) | Product/market research, creative generation, video editing, Landing Lab/CRO, integrations and the Windows preview; [UI review workspace](riverz-systems.md#riverz-ai-ui-workspace) |
-| [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase) | Merchant-specific assistance and commerce workflows; [Dealers and Ventas adaptations](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/VARIANTS.md), all extending wacrm |
+| [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase) | AI sales and support agents for WhatsApp, Instagram and online stores: orders, cash-on-delivery confirmation and cart recovery; [Dealers and Ventas adaptations](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/VARIANTS.md) for automotive and SaaS sales |
 | [Ruvi](https://github.com/excelenciaempire/ruvi-showcase) | Profit per order, cash and reserves, cash-on-delivery economics, checkout and subscriptions; it grew out of the earlier [Saldexo/Shopify accounting app](web-and-commerce.md#ruvi-formerly-riverz-balance-and-saldexo) |
 | [Raptor](https://github.com/excelenciaempire/radar-showcase) | Catalog collection, product/supplier research, stock history, COD economics and read-only assistant access in [one system](https://github.com/excelenciaempire/radar-showcase/blob/main/SYSTEM.md) |
 | [Rivo](https://github.com/excelenciaempire/rivo-releases) | Windows voice assistance, dictation, screen context and desktop interaction |
