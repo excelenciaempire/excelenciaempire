@@ -7,7 +7,7 @@ These are implementation areas within the product families below.
 <a id="riverz-dealers"></a>
 <a id="riverz-ventas"></a>
 
-Dealers and Ventas adapt Riverz CRM to automotive sales and internal SaaS sales. Their contributions and shared wacrm foundation are documented in the [CRM variants case](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/VARIANTS.md).
+Dealers and Ventas adapt Riverz CRM to automotive sales and internal SaaS sales. Their contributions are documented in the [CRM variants case](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/VARIANTS.md).
 
 ## Raptor
 
