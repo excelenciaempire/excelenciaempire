@@ -7,7 +7,7 @@ I build ecommerce software, AI-assisted workflows and Windows tools. My focus is
 | Product | What I work on |
 | --- | --- |
 | [Riverz AI](https://github.com/excelenciaempire/riverz-showcase) | Product research, creative generation, video editing and landing-page workflows in one application |
-| [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase) | Merchant-specific sales and support assistance, extending the wacrm foundation |
+| [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase) | AI agents that answer customers, close sales, confirm cash-on-delivery orders and recover carts on WhatsApp, Instagram and online stores |
 | [Ruvi](https://github.com/excelenciaempire/ruvi-showcase) | The financial system of an online store: real profit per order, cash, cash-on-delivery economics and subscriptions |
 | [Raptor](https://github.com/excelenciaempire/radar-showcase) | Market intelligence, product/supplier research and cash-on-delivery economics |
 | [Rivo](https://github.com/excelenciaempire/rivo-releases) | Windows voice assistance, dictation and desktop context |
