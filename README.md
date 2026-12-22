@@ -31,6 +31,6 @@ I build software for ecommerce, end to end: finding a product, making its ads, s
 
 **All my development work shown here was done with AI assistance.** I use programming fundamentals to define requirements, review code, debug failures and validate behavior. The case studies identify my contribution, upstream credits and development status. riverz harness and Screenplay are open source; the source of the other products is private.
 
-![AI usage from October 14 to November 12, 2026: 32.2B tokens across 1,837 sessions](assets/ai-usage-30-days.png)
+![AI usage from September 24 to December 22, 2026: 100B tokens across 3,750 sessions](assets/ai-usage-90-days.png)
 
 [LinkedIn](https://www.linkedin.com/in/juan-diego-rios/) · [X](https://x.com/juandiegorios_) · [riverz](https://riverzai.com)
