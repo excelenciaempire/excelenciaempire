@@ -31,6 +31,6 @@ Construyo software para ecommerce de punta a punta: encontrar un producto, hacer
 
 **Todo mi trabajo de desarrollo mostrado aquí se hizo con asistencia de IA.** Uso fundamentos de programación para definir requisitos, revisar código, depurar fallas y validar el comportamiento. Los casos de estudio identifican mi aporte, los créditos de origen y el estado de cada proyecto. riverz harness y Screenplay son de código abierto y el código de Neo es público; el código de los demás productos es privado.
 
-![Uso de IA del 24 de septiembre al 22 de diciembre de 2026: 100 mil millones de tokens en 3.750 sesiones](assets/ai-usage-90-days.png)
+![Uso de IA del 24 de septiembre al 22 de diciembre de 2026: 101 mil millones de tokens en 3.775 sesiones](assets/ai-usage-2026-12-22.png)
 
 [LinkedIn](https://www.linkedin.com/in/juan-diego-rios/) · [X](https://x.com/juandiegorios_) · [riverz](https://riverzai.com)
