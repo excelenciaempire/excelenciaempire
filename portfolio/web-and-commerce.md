@@ -4,21 +4,13 @@ These projects cover business applications, a client website, storefront customi
 
 ## Ruvi (formerly riverz Balance) and Saldexo
 
-[Ruvi case study](https://github.com/excelenciaempire/ruvi-showcase) · [Earlier screenshot tour](visual-tours.md#riverz-balance).
+[Ruvi case study](https://github.com/excelenciaempire/ruvi-showcase)
 
 **Work:** The earlier Saldexo/Shopify accounting application synchronizes orders, computes business figures, tracks transfers/expenses and optionally updates a spreadsheet. The same development repository contains its successor, **Ruvi**, presented in its own case study.
 
 **My contribution:** Evolving the financial model into a multi-business workspace with country/currency-specific settings, profitability and cash views, receipts, ledger entries and business-scoped integrations. This includes separate synchronization and reconciliation workflows, rather than treating every connector as one identical source.
 
 **Stack and status:** Python, JavaScript/HTML/CSS, PostgreSQL/Supabase and Clerk; the earlier application uses SQLite. Implementation and deployment notes exist, but official electronic tax issuance/filing is explicitly disconnected pending the required providers and taxpayer authorization. Private business amounts and credentials are not published.
-
-### Riverz Balance profitability
-
-![Riverz Balance profitability](../assets/balance-profitability-demo.png)
-
-Actual application with Demo · Argentina data, October 6, 2026; native Spanish/light interface. All financial figures are demonstration values.
-
-[Capture provenance](../SCREENSHOTS.md)
 
 ## Nicolas Vehiculos
 
@@ -36,7 +28,7 @@ Actual application with Demo · Argentina data, October 6, 2026; native Spanish/
 
 **Stack and status:** Storefront templates, HTML, CSS and JavaScript. The private repository contains layouts, snippets, settings and assets. This case presents those changes without publishing store configuration or claiming a newly verified production checkout.
 
-## Riverz company website
+## riverz company website
 
 **Work:** A bilingual Spanish/English company site and project portfolio, with static project pages, original application captures and an interactive Three.js visual.
 

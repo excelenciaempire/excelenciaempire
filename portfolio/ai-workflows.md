@@ -6,11 +6,11 @@ This is part of my development work as well as my product work. Internal tools, 
 
 [Functional screenshot tour](visual-tours.md#content-studio).
 
-**Work:** An internal content-production application linking reference research, transcription, original script writing, editorial review, avatar-production handoffs and editing/export in Riverz.
+**Work:** An internal content-production application linking reference research, transcription, original script writing, editorial review, avatar-production handoffs and editing/export in riverz.
 
 **My contribution:** The workflow and local pilot, source-backed script packages, approval states, production handoffs and integration with the surrounding tools.
 
-**Stack and status:** TypeScript/Node.js, external research/media services and Riverz. The repository records local implementation, editorial material and pilot exports. These do not establish a fully unattended daily production pipeline or completed social publishing. Third-party reference material and personal production assets are not published here.
+**Stack and status:** TypeScript/Node.js, external research/media services and riverz. The repository records local implementation, editorial material and pilot exports. These do not establish a fully unattended daily production pipeline or completed social publishing. Third-party reference material and personal production assets are not published here.
 
 ### Content Studio production handoff
 

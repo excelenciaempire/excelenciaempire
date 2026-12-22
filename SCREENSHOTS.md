@@ -1,28 +1,12 @@
 # Original application captures
 
+## Profile images: December 21, 2026
+
+Reduced to 1200 px from the original captures; nothing else was changed. The full-size originals and their records are in each product repository: [riverz AI](https://github.com/excelenciaempire/riverz-showcase/blob/main/SCREENSHOTS.md), [riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/SCREENSHOTS.md), [Ruvi](https://github.com/excelenciaempire/ruvi-showcase/blob/main/SCREENSHOTS.md), [Raptor](https://github.com/excelenciaempire/radar-showcase/blob/main/SCREENSHOTS.md), [riverz harness](https://github.com/excelenciaempire/harness) and [Rivo](https://github.com/excelenciaempire/rivo-releases#about-these-images).
+
 ## Gallery added November 3, 2026
 
 All files below are original capture bytes. No generated interface, translated overlay, replacement text, CSS restyling, image retouching or compositing was used. Native light mode and English were selected where available; archived captures retain their original language and appearance.
-
-### Riverz Harness controls
-
-[harness-control-qa.png](assets/harness-control-qa.png)
-
-Actual local application QA, October 8, 2026; English/dark interface with isolated test-profile settings and zero recorded usage.
-
-Original control-en.png from the native/runtime verification documented in app-quality.md. The fixture run demonstrates the application interface, not successful paid work. Brops/Bops and Rivo foundations retain their existing credits.
-
-SHA-256: `1a271a9e7759b956eaf141b07047ffb1e54b495f1646401558c2c99cf2bb25f9`
-
-### Riverz Balance profitability
-
-[balance-profitability-demo.png](assets/balance-profitability-demo.png)
-
-Actual application with Demo · Argentina data, October 6, 2026; native Spanish/light interface. All financial figures are demonstration values.
-
-Original browser screenshot from the Riverz Balance verification archive. Its verification page explicitly identifies demonstration data and excludes real-business information.
-
-SHA-256: `bfe37c39a9dcf7becb51c8741f88485f35423254bfc6d0374bc9f3e5d3dc4336`
 
 ### Visualizador architecture canvas
 
@@ -47,16 +31,6 @@ SHA-256: `5197e5b4fdb43090a26a90f2f90e23a3242acaa936c4adcfd40bc728c62112bf`
 ## Functional gallery review — November 4, 2026
 
 This review adds functional context and original archived images. It does not date older images as new captures. Original pixels, language and native appearance are retained.
-
-### Profitability review — gallery record
-
-[balance-profitability-demo.png](assets/balance-profitability-demo.png)
-
-October 6, 2026; native Spanish/light, Demo Argentina figures.
-
-Previously published original; its original capture record is retained in SCREENSHOTS.md.
-
-SHA-256: `bfe37c39a9dcf7becb51c8741f88485f35423254bfc6d0374bc9f3e5d3dc4336`
 
 ### Architecture canvas — gallery record
 
@@ -107,33 +81,3 @@ October 4, 2026 local application QA; Spanish/light with no imported reference i
 Original 1440-Referencias.png from the Content Studio native-interface QA archive. The visible public account is the owner's reference entry.
 
 SHA-256: `c4de4dfa927183504feaae817ab5bef14c7b73b752026e0577de55d5529934e7`
-
-### Harness controls — gallery record
-
-[harness-control-qa.png](assets/harness-control-qa.png)
-
-October 8, 2026 local QA; English/dark with a test profile.
-
-Previously published original; its original capture record is retained in SCREENSHOTS.md.
-
-SHA-256: `1a271a9e7759b956eaf141b07047ffb1e54b495f1646401558c2c99cf2bb25f9`
-
-### Client workspaces — gallery record
-
-[harness-client-context-qa.png](assets/harness-client-context-qa.png)
-
-October 8, 2026 local QA; Spanish/dark with an explicitly named fixture client.
-
-Original clients.png from docs/qa/screenshots; fixture profile without customer records.
-
-SHA-256: `977e96ca841618b62ace9b10dfa9b0a25d2b8d68b8830e51124ffd90d58858ce`
-
-### Task center — gallery record
-
-[harness-task-list-qa.png](assets/harness-task-list-qa.png)
-
-October 8, 2026 local QA; Spanish/dark, empty task list.
-
-Original jobs.png from docs/qa/screenshots; the view does not demonstrate a completed or scheduled task.
-
-SHA-256: `9bca3553dbca614349a4c80e918e02ea353f2bec0fda650ef9de03fed1a412ce`

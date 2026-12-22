@@ -10,23 +10,15 @@ This work includes original tools and adaptations of existing applications. All 
 
 **Stack and status:** TypeScript, Next.js, Electron, Windows APIs and QEMU-based local computers. The private implementation documents Windows builds and native checks. Bops's FSL license and branding notices remain in place; this is an adaptation, not a claim of original authorship of Bops.
 
-## Riverz Harness
+## riverz harness
 
-[Functional screenshot tour](visual-tours.md#riverz-harness).
+[Public repository](https://github.com/excelenciaempire/harness) · MIT
 
-**Work:** A separate Windows application combining Brops-derived agent-team workflows, Rivo voice and a persistent operations center for goals, tasks, projects and documents.
+**Work:** A desktop workspace for a team of AI agents. Each agent has a role, a memory and a browser, and asks before it sends, publishes, spends or deletes.
 
-**My contribution:** Connecting the team and voice flows, independent application identity/profile, project worktrees, persistent schedules, interruption recovery and review of uncertain external actions.
+**My contribution:** The desktop app, local subscriptions, workspaces and teamwork, permissions, the local browser, voice and Rivo, channels, MCP connections and team access.
 
-**Stack and status:** TypeScript, Next.js, Electron and an integrated Python voice companion. The repository contains installer and native-QA documentation. The foundation remains Brops/Bops plus Rivo; the inherited FSL and third-party notices are retained.
-
-### Riverz Harness controls
-
-![Riverz Harness controls](../assets/harness-control-qa.png)
-
-Actual local application QA, October 8, 2026; English/dark interface with isolated test-profile settings and zero recorded usage.
-
-[Capture provenance](../SCREENSHOTS.md)
+**Stack and status:** TypeScript, React, Hono, SQLite and Electron. It started from [bot-hq](https://github.com/nickvasilescu/bot-hq) by Nick Vasilescu (MIT), credited in the repository. Built and used on Windows.
 
 ## Screenplay
 

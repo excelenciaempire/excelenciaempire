@@ -1,19 +1,8 @@
 # Additional application tours
 
-These are supporting applications and workspaces in the [work catalog](README.md). Main products have their own tours: [Riverz AI](https://github.com/excelenciaempire/riverz-showcase/blob/main/FEATURES.md), [Riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/FEATURES.md), [Radar](https://github.com/excelenciaempire/radar-showcase/blob/main/FEATURES.md) and [Rivo](https://github.com/excelenciaempire/rivo-releases/blob/main/FEATURES.md).
+These are supporting applications and workspaces in the [work catalog](README.md). Main products have their own tours: [riverz AI](https://github.com/excelenciaempire/riverz-showcase/blob/main/FEATURES.md), [riverz CRM](https://github.com/excelenciaempire/riverz-crm-showcase/blob/main/FEATURES.md), [Ruvi](https://github.com/excelenciaempire/ruvi-showcase/blob/main/FEATURES.md), [Raptor](https://github.com/excelenciaempire/radar-showcase/blob/main/FEATURES.md), [riverz harness](https://github.com/excelenciaempire/harness) and [Rivo](https://github.com/excelenciaempire/rivo-releases/blob/main/FEATURES.md).
 
 The images below are original archived application captures. Native QA state and demonstration data are identified per image.
-
-## Riverz Balance
-
-### Profitability review
-
-Read the accounting application's profitability view using its demo business.
-
-![Profitability review](../assets/balance-profitability-demo.png)
-
-*October 6, 2026; native Spanish/light, Demo Argentina figures.*
-
 
 ## Visualizador
 
@@ -62,35 +51,6 @@ Add a public reference URL or select a downloaded video for the research workflo
 ![Reference intake](../assets/content-studio-references.png)
 
 *October 4, 2026 local application QA; Spanish/light with no imported reference in the view.*
-
-
-## Riverz Harness
-
-### Harness controls
-
-Inspect the combined desktop application's controls and isolated settings.
-
-![Harness controls](../assets/harness-control-qa.png)
-
-*October 8, 2026 local QA; English/dark with a test profile.*
-
-
-### Client workspaces
-
-Keep client-specific context, assistant routing and a repository reference together.
-
-![Client workspaces](../assets/harness-client-context-qa.png)
-
-*October 8, 2026 local QA; Spanish/dark with an explicitly named fixture client.*
-
-
-### Task center
-
-Inspect the task-center entry point inside the desktop operations workspace.
-
-![Task center](../assets/harness-task-list-qa.png)
-
-*October 8, 2026 local QA; Spanish/dark, empty task list.*
 
 
 ## Other catalog work
