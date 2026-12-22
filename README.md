@@ -15,11 +15,11 @@ I build software for ecommerce, end to end: finding a product, making its ads, s
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness"><img src="assets/harness-2026-12-22.png" alt="A chat in riverz harness with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness">riverz harness · open source</a></b><br>A desktop workspace for a team of AI agents on the subscriptions you already pay for. MIT.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/neo"><img src="assets/neo-2026-12-22.png" alt="Neo: a green glass N with five connected nodes"></a><br><b><a href="https://github.com/excelenciaempire/neo">Neo</a></b><br>A cybersecurity suite with five AI agents for authorized audits: public research, web apps, networks and the final report.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/neo"><img src="assets/neo-cover-2026-12-22.png" alt="Neo: a green glass N with five connected nodes"></a><br><b><a href="https://github.com/excelenciaempire/neo">Neo</a></b><br>A cybersecurity suite with five AI agents for authorized audits: public research, web apps, networks and the final report.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases"><img src="assets/rivo-2026-12-21.png" alt="Rivo over a sample dashboard"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases">Rivo</a></b><br>An assistant that works your PC by voice: it opens apps, clicks, types, finds files and repeats tasks. Point at anything on screen and your AI agents see it too. Free for Windows.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/screenplay"><img src="assets/screenplay-2026-12-22.png" alt="The Screenplay panel"></a><br><b><a href="https://github.com/excelenciaempire/screenplay">Screenplay · open source</a></b><br>A screen recorder that drives the browser itself: you write what should happen, it rehearses, then records it with a cursor that moves like a hand. MIT.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/screenplay"><img src="assets/screenplay-panel-2026-12-22.png" alt="The Screenplay panel"></a><br><b><a href="https://github.com/excelenciaempire/screenplay">Screenplay · open source</a></b><br>A screen recorder that drives the browser itself: you write what should happen, it rehearses, then records it with a cursor that moves like a hand. MIT.</td>
 </tr>
 </table>
 
