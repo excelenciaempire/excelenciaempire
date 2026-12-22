@@ -14,18 +14,22 @@ I build software for ecommerce, end to end: finding a product, making its ads, s
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/radar-showcase"><img src="assets/raptor-2026-12-21.png" alt="Raptor product catalog"></a><br><b><a href="https://github.com/excelenciaempire/radar-showcase">Raptor</a></b><br>Market intelligence: product catalog, competitors and cash-on-delivery calculations.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness"><img src="assets/harness-2026-12-21.png" alt="A chat in riverz harness with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness">riverz harness · open source</a></b><br>A desktop workspace for a team of AI agents on the subscriptions you already pay for. MIT.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases"><img src="assets/rivo-2026-12-21.png" alt="Rivo over a sample dashboard"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases">Rivo</a></b><br>Point at your screen, say what you want, and your AI agent sees exactly what you mean. Free for Windows.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness"><img src="assets/harness-2026-12-22.png" alt="A chat in riverz harness with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness">riverz harness · open source</a></b><br>A desktop workspace for a team of AI agents on the subscriptions you already pay for. MIT.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.md"><img src="assets/meetings-2026-12-22.png" alt="The notes of a meeting with two agents, with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.md">Agents in Google Meet</a></b><br>The harness agents join real meetings: they listen, talk with their own voice, work while you speak and leave the notes.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases"><img src="assets/rivo-2026-12-21.png" alt="Rivo over a sample dashboard"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases">Rivo</a></b><br>An assistant that works your PC by voice: it opens apps, clicks, types, finds files and repeats tasks. Point at anything on screen and your AI agents see it too. Free for Windows.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/screenplay"><img src="assets/screenplay-2026-12-22.png" alt="The Screenplay panel"></a><br><b><a href="https://github.com/excelenciaempire/screenplay">Screenplay · open source</a></b><br>A screen recorder that drives the browser itself: you write what should happen, it rehearses, then records it with a cursor that moves like a hand. MIT.</td>
 </tr>
 </table>
 
-*Screens captured on December 21, 2026, except Rivo (version 1.33, November 2026). Customers, stores and figures shown for riverz CRM, Ruvi and riverz harness are sample data.*
+*Screens captured on December 21 and 22, 2026, except Rivo (version 1.33, November 2026). Customers, stores and figures shown for riverz CRM, Ruvi and riverz harness are sample data.*
 
 [Work catalog](portfolio/README.md): CRM adaptations, client websites, automation and internal tools.
 
 ## How I build
 
-**All my development work shown here was done with AI assistance.** I use programming fundamentals to define requirements, review code, debug failures and validate behavior. The case studies identify my contribution, upstream credits and development status. riverz harness is open source; the source of the other products is private.
+**All my development work shown here was done with AI assistance.** I use programming fundamentals to define requirements, review code, debug failures and validate behavior. The case studies identify my contribution, upstream credits and development status. riverz harness and Screenplay are open source; the source of the other products is private.
 
 ![AI usage from October 14 to November 12, 2026: 32.2B tokens across 1,837 sessions](assets/ai-usage-30-days.png)
 

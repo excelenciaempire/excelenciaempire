@@ -14,18 +14,22 @@ Construyo software para ecommerce de punta a punta: encontrar un producto, hacer
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/radar-showcase/blob/main/README.es.md"><img src="assets/raptor-2026-12-21.png" alt="Catálogo de productos de Raptor"></a><br><b><a href="https://github.com/excelenciaempire/radar-showcase/blob/main/README.es.md">Raptor</a></b><br>Inteligencia de mercado: catálogo de productos, competidores y cálculos de contra entrega.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md"><img src="assets/harness-2026-12-21.png" alt="Un chat de riverz harness con datos de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md">riverz harness · código abierto</a></b><br>Un espacio de escritorio para un equipo de agentes de IA con las suscripciones que ya pagas. MIT.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md"><img src="assets/rivo-2026-12-21.png" alt="Rivo sobre un panel de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md">Rivo</a></b><br>Señalas en la pantalla, dices lo que quieres y tu agente de IA ve exactamente a qué te refieres. Gratis para Windows.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md"><img src="assets/harness-2026-12-22.png" alt="Un chat de riverz harness con datos de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md">riverz harness · código abierto</a></b><br>Un espacio de escritorio para un equipo de agentes de IA con las suscripciones que ya pagas. MIT.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.es.md"><img src="assets/meetings-2026-12-22.png" alt="Las notas de una reunión con dos agentes, con datos de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.es.md">Agentes en Google Meet</a></b><br>Los agentes del harness entran a reuniones reales: oyen, hablan con su voz, trabajan mientras hablas y dejan las notas.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md"><img src="assets/rivo-2026-12-21.png" alt="Rivo sobre un panel de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md">Rivo</a></b><br>Un asistente que maneja tu PC por voz: abre aplicaciones, hace clic, escribe, encuentra archivos y repite tareas. Y si señalas algo en la pantalla, tus agentes de IA lo ven. Gratis para Windows.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/screenplay/blob/main/README.es.md"><img src="assets/screenplay-2026-12-22.png" alt="El panel de Screenplay"></a><br><b><a href="https://github.com/excelenciaempire/screenplay/blob/main/README.es.md">Screenplay · código abierto</a></b><br>Un grabador de pantalla que maneja el navegador solo: escribes lo que debe pasar, lo ensaya y lo graba con un cursor que se mueve como una mano. MIT.</td>
 </tr>
 </table>
 
-*Pantallas capturadas el 21 de diciembre de 2026, excepto Rivo (versión 1.33, noviembre de 2026). Los clientes, tiendas y cifras de riverz CRM, Ruvi y riverz harness son datos de ejemplo.*
+*Pantallas capturadas el 21 y 22 de diciembre de 2026, excepto Rivo (versión 1.33, noviembre de 2026). Los clientes, tiendas y cifras de riverz CRM, Ruvi y riverz harness son datos de ejemplo.*
 
 [Catálogo de trabajos (inglés)](portfolio/README.md): adaptaciones del CRM, sitios para clientes, automatización y herramientas internas.
 
 ## Cómo construyo
 
-**Todo mi trabajo de desarrollo mostrado aquí se hizo con asistencia de IA.** Uso fundamentos de programación para definir requisitos, revisar código, depurar fallas y validar el comportamiento. Los casos de estudio identifican mi aporte, los créditos de origen y el estado de cada proyecto. riverz harness es de código abierto; el código de los demás productos es privado.
+**Todo mi trabajo de desarrollo mostrado aquí se hizo con asistencia de IA.** Uso fundamentos de programación para definir requisitos, revisar código, depurar fallas y validar el comportamiento. Los casos de estudio identifican mi aporte, los créditos de origen y el estado de cada proyecto. riverz harness y Screenplay son de código abierto; el código de los demás productos es privado.
 
 ![Uso de IA del 14 de octubre al 12 de noviembre de 2026: 32,2 mil millones de tokens en 1.837 sesiones](assets/ai-usage-30-days.png)
 
