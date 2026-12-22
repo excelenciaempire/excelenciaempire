@@ -15,7 +15,7 @@ I build software for ecommerce, end to end: finding a product, making its ads, s
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness"><img src="assets/harness-2026-12-22.png" alt="A chat in riverz harness with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness">riverz harness · open source</a></b><br>A desktop workspace for a team of AI agents on the subscriptions you already pay for. MIT.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.md"><img src="assets/meetings-2026-12-22.png" alt="The notes of a meeting with two agents, with sample data"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.md">Agents in Google Meet</a></b><br>The harness agents join real meetings: they listen, talk with their own voice, work while you speak and leave the notes.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/neo"><img src="assets/neo-2026-12-22.png" alt="Neo: a green glass N with five connected nodes"></a><br><b><a href="https://github.com/excelenciaempire/neo">Neo</a></b><br>A cybersecurity suite with five AI agents for authorized audits: public research, web apps, networks and the final report.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases"><img src="assets/rivo-2026-12-21.png" alt="Rivo over a sample dashboard"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases">Rivo</a></b><br>An assistant that works your PC by voice: it opens apps, clicks, types, finds files and repeats tasks. Point at anything on screen and your AI agents see it too. Free for Windows.</td>
@@ -29,7 +29,7 @@ I build software for ecommerce, end to end: finding a product, making its ads, s
 
 ## How I build
 
-**All my development work shown here was done with AI assistance.** I use programming fundamentals to define requirements, review code, debug failures and validate behavior. The case studies identify my contribution, upstream credits and development status. riverz harness and Screenplay are open source; the source of the other products is private.
+**All my development work shown here was done with AI assistance.** I use programming fundamentals to define requirements, review code, debug failures and validate behavior. The case studies identify my contribution, upstream credits and development status. riverz harness and Screenplay are open source, and the code of Neo is public; the source of the other products is private.
 
 ![AI usage from September 24 to December 22, 2026: 100B tokens across 3,750 sessions](assets/ai-usage-90-days.png)
 

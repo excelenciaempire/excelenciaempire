@@ -15,7 +15,7 @@ Construyo software para ecommerce de punta a punta: encontrar un producto, hacer
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md"><img src="assets/harness-2026-12-22.png" alt="Un chat de riverz harness con datos de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/README.es.md">riverz harness · código abierto</a></b><br>Un espacio de escritorio para un equipo de agentes de IA con las suscripciones que ya pagas. MIT.</td>
-<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.es.md"><img src="assets/meetings-2026-12-22.png" alt="Las notas de una reunión con dos agentes, con datos de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/harness/blob/main/docs/MEETINGS.es.md">Agentes en Google Meet</a></b><br>Los agentes del harness entran a reuniones reales: oyen, hablan con su voz, trabajan mientras hablas y dejan las notas.</td>
+<td width="50%" valign="top"><a href="https://github.com/excelenciaempire/neo/blob/main/README.es.md"><img src="assets/neo-2026-12-22.png" alt="Neo: una N de cristal verde con cinco nodos conectados"></a><br><b><a href="https://github.com/excelenciaempire/neo/blob/main/README.es.md">Neo</a></b><br>Una suite de ciberseguridad con cinco agentes de IA para auditorías autorizadas: investigación pública, aplicaciones web, redes y el informe final.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md"><img src="assets/rivo-2026-12-21.png" alt="Rivo sobre un panel de ejemplo"></a><br><b><a href="https://github.com/excelenciaempire/rivo-releases/blob/main/README.es.md">Rivo</a></b><br>Un asistente que maneja tu PC por voz: abre aplicaciones, hace clic, escribe, encuentra archivos y repite tareas. Y si señalas algo en la pantalla, tus agentes de IA lo ven. Gratis para Windows.</td>
@@ -29,7 +29,7 @@ Construyo software para ecommerce de punta a punta: encontrar un producto, hacer
 
 ## Cómo construyo
 
-**Todo mi trabajo de desarrollo mostrado aquí se hizo con asistencia de IA.** Uso fundamentos de programación para definir requisitos, revisar código, depurar fallas y validar el comportamiento. Los casos de estudio identifican mi aporte, los créditos de origen y el estado de cada proyecto. riverz harness y Screenplay son de código abierto; el código de los demás productos es privado.
+**Todo mi trabajo de desarrollo mostrado aquí se hizo con asistencia de IA.** Uso fundamentos de programación para definir requisitos, revisar código, depurar fallas y validar el comportamiento. Los casos de estudio identifican mi aporte, los créditos de origen y el estado de cada proyecto. riverz harness y Screenplay son de código abierto y el código de Neo es público; el código de los demás productos es privado.
 
 ![Uso de IA del 24 de septiembre al 22 de diciembre de 2026: 100 mil millones de tokens en 3.750 sesiones](assets/ai-usage-90-days.png)
 
